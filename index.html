@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookSky</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="navbar">
+        <h1>Programming Language</h1>
+    </div>
+    <div class="container">
+        <div class="program-container">
+            <h2>Java</h2>
+            <h5>James Gosling</h5>
+            <p>Java is a high-level,class-based,object-oriented programming language designed to have as few implementation dependencies as possible.</p>
+            <button onclick="deletecourse(event)">Delete</button>
+        </div>
+        
+    </div>
+    <div class="popup-overlay"></div>
+    <div class="popup-box">
+        <h2>Add Course</h2>
+        <form>
+            <input type="text" placeholder="Course Name" id="course-name-input">
+            <input type="text" placeholder="Author Name" id="course-author-input">
+            <textarea placeholder="Description" id="course-description-input"></textarea>
+            <button id="add-course">ADD</button>
+            <button id="cancel-popup">CANCEL</button>
+        </form>
+    </div>
+    <button class="add-button" id="add-popup-button">+</button>
+    <script src="script.js"></script>
+</body>
+</html>
